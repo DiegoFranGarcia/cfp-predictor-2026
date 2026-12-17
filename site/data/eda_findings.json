@@ -1,0 +1,171 @@
+{
+  "sigma_error": 15.59,
+  "sigma_winprob": 14.58,
+  "brier_spread": 0.1723,
+  "spread_to_winprob": [
+    [
+      1.0,
+      0.527
+    ],
+    [
+      3.0,
+      0.582
+    ],
+    [
+      7.0,
+      0.684
+    ],
+    [
+      10.0,
+      0.754
+    ],
+    [
+      14.0,
+      0.832
+    ],
+    [
+      21.0,
+      0.925
+    ],
+    [
+      28.0,
+      0.973
+    ]
+  ],
+  "hfa_mean": 2.29,
+  "hfa_by_season": {
+    "2014": 2.13,
+    "2015": 2.07,
+    "2016": 2.35,
+    "2017": 2.44,
+    "2018": 2.15,
+    "2019": 2.74,
+    "2020": 0.76,
+    "2021": 1.74,
+    "2022": 1.81,
+    "2023": 2.42,
+    "2024": 3.0,
+    "2025": 3.08,
+    "2026": 3.06
+  },
+  "predictive_stats": [
+    {
+      "stat": "margin",
+      "describes": 1.0,
+      "predicts": 0.549,
+      "stability": 0.602
+    },
+    {
+      "stat": "success_rate",
+      "describes": 0.91,
+      "predicts": 0.538,
+      "stability": 0.593
+    },
+    {
+      "stat": "ppa",
+      "describes": 0.96,
+      "predicts": 0.537,
+      "stability": 0.56
+    },
+    {
+      "stat": "sd_success_rate",
+      "describes": 0.849,
+      "predicts": 0.501,
+      "stability": 0.542
+    },
+    {
+      "stat": "sd_ppa",
+      "describes": 0.913,
+      "predicts": 0.501,
+      "stability": 0.506
+    },
+    {
+      "stat": "pass_ppa",
+      "describes": 0.856,
+      "predicts": 0.47,
+      "stability": 0.434
+    },
+    {
+      "stat": "pd_success_rate",
+      "describes": 0.832,
+      "predicts": 0.457,
+      "stability": 0.388
+    },
+    {
+      "stat": "pd_ppa",
+      "describes": 0.836,
+      "predicts": 0.454,
+      "stability": 0.348
+    },
+    {
+      "stat": "rush_ppa",
+      "describes": 0.795,
+      "predicts": 0.439,
+      "stability": 0.403
+    },
+    {
+      "stat": "line_yards",
+      "describes": 0.711,
+      "predicts": 0.425,
+      "stability": 0.383
+    },
+    {
+      "stat": "stuff_rate",
+      "describes": -0.558,
+      "predicts": -0.352,
+      "stability": 0.372
+    },
+    {
+      "stat": "power_success",
+      "describes": 0.494,
+      "predicts": 0.258,
+      "stability": 0.177
+    },
+    {
+      "stat": "explosiveness",
+      "describes": 0.14,
+      "predicts": 0.041,
+      "stability": 0.23
+    }
+  ],
+  "bye_effect_pts": 1.16,
+  "short_rest_effect_pts": -0.09,
+  "bye_ats_pts": 0.36,
+  "bye_ats_n": 1505,
+  "post_rest_slope": -0.244,
+  "post_rest_slope_se": 0.142,
+  "by_phase": [
+    {
+      "phase": "CFP",
+      "games": 52,
+      "sigma": 17.339,
+      "MAE": 13.721,
+      "brier": 0.186,
+      "fav_win_rate": 0.712,
+      "expected_fav_win": 0.681
+    },
+    {
+      "phase": "bowl (non-CFP)",
+      "games": 430,
+      "sigma": 16.122,
+      "MAE": 12.657,
+      "brier": 0.225,
+      "fav_win_rate": 0.637,
+      "expected_fav_win": 0.649
+    },
+    {
+      "phase": "regular season",
+      "games": 9380,
+      "sigma": 15.551,
+      "MAE": 12.244,
+      "brier": 0.17,
+      "fav_win_rate": 0.743,
+      "expected_fav_win": 0.743
+    }
+  ],
+  "cfp": {
+    "games": 52,
+    "fav_wins": 37,
+    "expected_fav_wins": 35.4
+  }
+}
