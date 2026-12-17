@@ -79,6 +79,30 @@ The published ratings are end-of-season numbers that already include the games
 you'd be predicting. Never use them as model inputs in a backtest; they're only
 for checking how your ratings line up with established ones.
 
+## The site
+
+`site/` is a static site (plain HTML, CSS and JavaScript) published to GitHub Pages by
+`.github/workflows/deploy.yml`. It is a frozen snapshot of the pre-playoff forecast:
+nothing needs updating after it's published.
+
+Pages: Forecast (bracket, title odds, first-round lines, odds by round, about),
+Ratings (every FBS team), Method (how it works and the backtest).
+
+It reads four files in `site/data/`:
+
+| File | Written by |
+|---|---|
+| `bracket_2026.json` | notebook 03 |
+| `eda_findings.json` | notebook 01 |
+| `ratings_2026.json`, `backtest.json` | `python src/export_site.py` |
+
+Preview locally (the pages load data with `fetch`, so opening the HTML file directly won't work):
+
+```bash
+python -m http.server 8000 -d site
+# then open http://localhost:8000
+```
+
 ## Data source
 
 All data comes from [CollegeFootballData.com](https://collegefootballdata.com).

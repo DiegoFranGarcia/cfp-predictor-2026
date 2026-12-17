@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>2026 CFP Forecast: method</title>
+  <meta name="description" content="How the ratings and playoff forecast are built and tested.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 rx=%276%27 fill=%27%231a1a1a%27/%3E%3Cpath d=%27M9 6v20M16 6v20M23 6v20%27 stroke=%27%23cdb084%27 stroke-width=%272.4%27/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body data-page="method.html">
+  <a class="skip" href="#main">Skip to content</a>
+  <header id="site-header"></header>
+  <main id="main">
+    <section class="page-top">
+      <div class="wrap">
+        <h1>Method</h1>
+        <p class="lede">How the ratings work, and how they did on six seasons they never saw.</p>
+        <div class="stats" id="strengths"></div>
+      </div>
+    </section>
+
+    <section class="block" aria-labelledby="how-h">
+      <div class="wrap">
+        <div class="section-head"><h2 id="how-h">How it works</h2></div>
+        <ol class="steps">
+          <li><div><b>Data.</b> Every FBS game since 2014: scores, play-by-play efficiency, betting lines, roster talent.</div></li>
+          <li><div><b>Ratings.</b> Rebuilt every week from games already played, adjusted for opponent and home field.</div></li>
+          <li><div><b>Power rating.</b> Scoring margin, efficiency and a preseason estimate, weighted by what predicted best.</div></li>
+          <li><div><b>Win chances.</b> The rating gap is the predicted margin; real results vary by about 16 points around it.</div></li>
+          <li><div><b>Bracket.</b> The playoff is simulated 100,000 times.</div></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="block" aria-labelledby="bt-h">
+      <div class="wrap">
+        <div class="section-head"><h2 id="bt-h">Backtest</h2><p id="bt-sub">2020–2025, using only games played before each prediction</p></div>
+        <div class="table-scroll"><table id="bt-table"></table></div>
+        <div class="two-col" style="margin-top:32px">
+          <div>
+            <h3>Accuracy by season</h3>
+            <p class="muted small">Brier score, lower is better. Shaded seasons were never used to tune the model.</p>
+            <div class="chart" id="bt-chart"></div>
+          </div>
+          <div>
+            <h3>Calibration</h3>
+            <p class="muted small">Predicted win chance vs. how often those teams actually won.</p>
+            <div class="chart" id="calib-chart"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="block" aria-labelledby="find-h">
+      <div class="wrap">
+        <div class="section-head"><h2 id="find-h">What the data says</h2></div>
+        <div class="two-col">
+          <div>
+            <h3>What a spread means</h3>
+            <p class="muted small" id="spread-text"></p>
+            <div class="table-scroll"><table id="spread-table"></table></div>
+          </div>
+          <div>
+            <h3>Home field</h3>
+            <p class="muted small" id="hfa-text"></p>
+            <div class="chart" id="hfa-chart"></div>
+          </div>
+        </div>
+        <h3 style="margin-top:36px">What predicts future results</h3>
+        <p class="muted small" id="pred-text"></p>
+        <div class="chart" id="pred-chart"></div>
+        <h3 style="margin-top:28px">Byes</h3>
+        <p class="muted small" id="bye-text"></p>
+      </div>
+    </section>
+
+    <section class="block" aria-labelledby="vegas-h">
+      <div class="wrap">
+        <div class="section-head"><h2 id="vegas-h">Model vs. Vegas through the season</h2><p>Average miss, in points</p></div>
+        <div class="table-scroll" style="max-width:520px"><table id="bucket-table"></table></div>
+        <p class="muted small" id="vegas-text"></p>
+      </div>
+    </section>
+
+    <section class="block" aria-labelledby="lim-h">
+      <div class="wrap">
+        <div class="section-head"><h2 id="lim-h">Limits</h2></div>
+        <ul class="plain muted">
+          <li>Injuries and opt-outs aren't in the data.</li>
+          <li>Transfers make preseason estimates less reliable.</li>
+          <li>Possible rust after a first-round bye isn't built in.</li>
+        </ul>
+      </div>
+    </section>
+    <div class="page-end"></div>
+  </main>
+  <footer id="site-footer"></footer>
+  <script src="assets/common.js"></script>
+  <script src="assets/method.js"></script>
+</body>
+</html>

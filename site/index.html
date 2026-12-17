@@ -3,10 +3,64 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>CFP Predictor 2026</title>
+  <title>2026 CFP Forecast</title>
+  <meta name="description" content="A data model's forecast of the 2026 College Football Playoff, from 100,000 simulated brackets.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 rx=%276%27 fill=%27%231a1a1a%27/%3E%3Cpath d=%27M9 6v20M16 6v20M23 6v20%27 stroke=%27%23cdb084%27 stroke-width=%272.4%27/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/style.css">
 </head>
-<body>
-  <h1>CFP Predictor 2026</h1>
-  <p>Coming soon: bracket odds, team ratings, scorecard, and analysis &amp; method.</p>
+<body data-page="index.html">
+  <a class="skip" href="#main">Skip to content</a>
+  <header id="site-header"></header>
+  <main id="main">
+    <section class="page-top">
+      <div class="wrap">
+        <h1>2026 College Football Playoff Forecast</h1>
+        <p class="lede" id="lede">Made before the first round, from 100,000 simulated brackets.</p>
+      </div>
+    </section>
+
+    <section class="block" aria-labelledby="bracket-h">
+      <div class="wrap">
+        <div class="section-head"><h2 id="bracket-h">Bracket</h2><p>Chance each team reaches each game</p></div>
+        <p class="scroll-hint">Swipe sideways to see every round.</p>
+        <div class="bracket-scroll"><div class="bracket" id="bracket"></div></div>
+      </div>
+    </section>
+
+    <section class="block" aria-labelledby="odds-h">
+      <div class="wrap">
+        <div class="section-head"><h2 id="odds-h">Title odds</h2><p>Chance to win the national championship</p></div>
+        <div class="odds" id="odds"></div>
+      </div>
+    </section>
+
+    <section class="block" aria-labelledby="match-h">
+      <div class="wrap">
+        <div class="section-head"><h2 id="match-h">First round</h2><p>The model's line next to Vegas</p></div>
+        <div class="matchups" id="matchups"></div>
+      </div>
+    </section>
+
+    <section class="block" aria-labelledby="round-h">
+      <div class="wrap">
+        <div class="section-head"><h2 id="round-h">Odds by round</h2><p>Chance to reach each stage</p></div>
+        <div class="table-scroll"><table id="adv"></table></div>
+      </div>
+    </section>
+
+    <section class="about" aria-labelledby="about-h">
+      <div class="wrap">
+        <h2 id="about-h">About</h2>
+        <p>I'm Diego Garcia, a master's student in data science at the University of Texas at Austin. I built this project end to end in Python: pulling 13 seasons of college football data, rating every team week by week, testing the ratings against Vegas, and simulating the playoff 100,000 times.</p>
+        <p><a href="https://diegofgarcia.com">diegofgarcia.com</a> &nbsp;|&nbsp; <a href="https://github.com/DiegoFranGarcia/cfp-predictor-2026">Code on GitHub</a></p>
+      </div>
+    </section>
+  </main>
+  <footer id="site-footer"></footer>
+  <script src="assets/common.js"></script>
+  <script src="assets/bracket.js"></script>
 </body>
 </html>
