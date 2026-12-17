@@ -1,0 +1,295 @@
+
+======================================================================
+1. ROW COUNTS BY DATASET AND SEASON
+======================================================================
+dataset                   14    15    16    17    18    19    20    21    22    23    24    25    26   (column = season, '20' = 2020)
+advanced_game_stats     1696  1726  1714  1738  1762  1774  1138  1774  2918  2984  3212  3316  3286
+calendar                  17    16    16    16    16    17    29    16    16    16    17    17    16
+fbs_teams                128   128   128   130   130   130   128   130   131   133   134   136   138
+fpi_ratings              128   128   128   130   130   130   127   130   131   133   134   136   138
+games                   1586  1538  1549  1551  1556  1623  1125  2454  3705  3734  3801  3831  3849
+lines                    868   870   873   874   884   888   570   887  1463  1416  1573  1597  1616
+rankings                  17    16    16    16    16    17    16    16    16    16    17    17    15
+returning_production     125   128   128   128   130   130   130   128   130   131   133   134   136
+sp_ratings               129   129   129   129   131   131   131   131   132   134   135   137   139
+srs_ratings              128   128   128   130   130   130    77   130   261   261   265   266   268
+talent                     -   232   237   157   236   231   219   224   233   238   134   134   138
+
+======================================================================
+2. FIELDS IN ONE RECORD PER DATASET (season 2025)
+======================================================================
+
+--- advanced_game_stats (2025) ---
+  gameId                                        401752665
+  season                                        2025
+  seasonType                                    'regular'
+  week                                          1
+  team                                          'Alabama'
+  opponent                                      'Florida State'
+  offense.plays                                 72
+  offense.drives                                10
+  offense.ppa                                   0.02103464060512613
+  offense.totalPPA                              1.5144941235690812
+  offense.successRate                           0.375
+  offense.explosiveness                         1.366452788630703
+  offense.powerSuccess                          0.6666666666666666
+  offense.stuffRate                             0.18518518518518517
+  offense.lineYards                             3.3296296296296295
+  offense.lineYardsTotal                        90
+  offense.secondLevelYards                      0.8888888888888888
+  offense.secondLevelYardsTotal                 24
+  offense.openFieldYards                        0.2222222222222222
+  offense.openFieldYardsTotal                   6
+  offense.standardDowns.ppa                     0.03257909914206751
+  offense.standardDowns.successRate             0.43478260869565216
+  offense.standardDowns.explosiveness           0.9410639271614925
+  offense.passingDowns.ppa                      0.0006098293474606049
+  offense.passingDowns.successRate              0.2692307692307692
+  offense.passingDowns.explosiveness            2.58184953568559
+  offense.rushingPlays.ppa                      -0.11140149610845582
+  offense.rushingPlays.totalPPA                 -3.007840394928307
+  offense.rushingPlays.successRate              0.37037037037037035
+  offense.rushingPlays.explosiveness            0.6438820226802321
+  offense.passingPlays.ppa                      0.10049632263327529
+  offense.passingPlays.totalPPA                 4.522334518497388
+  offense.passingPlays.successRate              0.37777777777777777
+  offense.passingPlays.explosiveness            1.7914944156603918
+  defense.plays                                 63
+  defense.drives                                10
+  defense.ppa                                   0.2900566280759246
+  defense.totalPPA                              18.27356756878325
+  defense.successRate                           0.38095238095238093
+  defense.explosiveness                         1.6191613443445847
+  defense.powerSuccess                          0.75
+  defense.stuffRate                             0.16666666666666666
+  defense.lineYards                             3.191666666666667
+  defense.lineYardsTotal                        153
+  defense.secondLevelYards                      1.0416666666666667
+  defense.secondLevelYardsTotal                 50
+  defense.openFieldYards                        1.3125
+  defense.openFieldYardsTotal                   63
+  defense.standardDowns.ppa                     0.20401092497526863
+  defense.standardDowns.successRate             0.4186046511627907
+  defense.standardDowns.explosiveness           1.3261015510217593
+  defense.passingDowns.ppa                      0.47505488974233495
+  defense.passingDowns.successRate              0.3
+  defense.passingDowns.explosiveness            2.4983407243130604
+  defense.rushingPlays.ppa                      0.2687526967746538
+  defense.rushingPlays.totalPPA                 12.900129445183383
+  defense.rushingPlays.successRate              0.4166666666666667
+  defense.rushingPlays.explosiveness            1.3806075551316235
+  defense.passingPlays.ppa                      0.35822920823999116
+  defense.passingPlays.totalPPA                 5.373438123599867
+  defense.passingPlays.successRate              0.26666666666666666
+  defense.passingPlays.explosiveness            2.811930290409391
+
+--- calendar (2025) ---
+  season                                        2025
+  week                                          1
+  seasonType                                    'regular'
+  startDate                                     '2025-08-23T07:00:00.000Z'
+  endDate                                       '2025-09-02T06:59:00.000Z'
+  firstGameStart                                '2025-08-23T07:00:00.000Z'
+  lastGameStart                                 '2025-09-02T06:59:00.000Z'
+
+--- fbs_teams (2025) ---
+  id                                            2005
+  school                                        'Air Force'
+  mascot                                        'Falcons'
+  abbreviation                                  'AF'
+  alternateNames                                list[2]
+  conference                                    'Mountain West'
+  division                                      None
+  classification                                'fbs'
+  color                                         '#003594'
+  alternateColor                                '#ffffff'
+  logos                                         list[16]
+  twitter                                       '@AF_Football'
+  location.id                                   3713
+  location.name                                 'Falcon Stadium'
+  location.city                                 'Colorado Springs'
+  location.state                                'CO'
+  location.zip                                  '80840'
+  location.countryCode                          'US'
+  location.timezone                             'America/Denver'
+  location.latitude                             38.9969701
+  location.longitude                            -104.8436165
+  location.elevation                            '2024.875732'
+  location.capacity                             46692
+  location.constructionYear                     1962
+  location.grass                                False
+  location.dome                                 False
+
+--- fpi_ratings (2025) ---
+  year                                          2025
+  team                                          'UAB'
+  conference                                    'American Athletic'
+  fpi                                           -14.871
+  resumeRanks.strengthOfRecord                  109
+  resumeRanks.fpi                               124
+  resumeRanks.averageWinProbability             128
+  resumeRanks.strengthOfSchedule                84
+  resumeRanks.remainingStrengthOfSchedule       None
+  resumeRanks.gameControl                       124
+  efficiencies.overall                          21.277
+  efficiencies.offense                          41.031
+  efficiencies.defense                          17.484
+  efficiencies.specialTeams                     35.736
+
+--- games (2025) ---
+  id                                            401756846
+  season                                        2025
+  week                                          1
+  seasonType                                    'regular'
+  startDate                                     '2025-08-23T16:00:00.000Z'
+  startTimeTBD                                  False
+  completed                                     True
+  neutralSite                                   True
+  conferenceGame                                True
+  attendance                                    47221
+  venueId                                       3504
+  venue                                         'Aviva Stadium'
+  homeId                                        2306
+  homeTeam                                      'Kansas State'
+  homeClassification                            'fbs'
+  homeConference                                'Big 12'
+  homePoints                                    21
+  homeLineScores                                list[4]
+  homePostgameWinProbability                    0.050372593104839325
+  homePregameElo                                1669
+  homePostgameElo                               1666
+  awayId                                        66
+  awayTeam                                      'Iowa State'
+  awayClassification                            'fbs'
+  awayConference                                'Big 12'
+  awayPoints                                    24
+  awayLineScores                                list[4]
+  awayPostgameWinProbability                    0.9496274068951607
+  awayPregameElo                                1616
+  awayPostgameElo                               1619
+  excitementIndex                               6.029094160739601
+  highlights                                    ''
+  notes                                         'Aer Lingus College Football Classic'
+  playoff                                       None
+
+--- lines (2025) ---
+  id                                            401777325
+  season                                        2025
+  seasonType                                    'regular'
+  week                                          15
+  startDate                                     '2025-12-06T00:00:00.000Z'
+  homeTeamId                                    55
+  homeTeam                                      'Jacksonville State'
+  homeConference                                'Conference USA'
+  homeClassification                            'fbs'
+  homeScore                                     15
+  awayTeamId                                    338
+  awayTeam                                      'Kennesaw State'
+  awayConference                                'Conference USA'
+  awayClassification                            'fbs'
+  awayScore                                     19
+  lines                                         list[3]
+  [lines] items have fields:
+      provider                                  'Bovada'
+      spread                                    3
+      formattedSpread                           'Kennesaw State -3.0'
+      spreadOpen                                -1
+      overUnder                                 62.5
+      overUnderOpen                             57.5
+      homeMoneyline                             120
+      awayMoneyline                             -140
+
+--- rankings (2025) ---
+  season                                        2025
+  seasonType                                    'regular'
+  week                                          1
+  polls                                         list[5]
+  [polls] items have fields:
+      poll                                      'Coaches Poll'
+      isFinal                                   None
+      ranks                                     list[25]
+
+--- returning_production (2025) ---
+  season                                        2025
+  team                                          'Air Force'
+  conference                                    'Mountain West'
+  totalPPA                                      132.2
+  totalPassingPPA                               2.8
+  totalReceivingPPA                             78.1
+  totalRushingPPA                               51.3
+  percentPPA                                    0.63
+  percentPassingPPA                             0.226
+  percentReceivingPPA                           0.818
+  percentRushingPPA                             0.501
+  usage                                         0.556
+  passingUsage                                  0.075
+  receivingUsage                                0.828
+  rushingUsage                                  0.64
+
+--- sp_ratings (2025) ---
+  year                                          2025
+  team                                          'Indiana'
+  conference                                    'Big Ten'
+  rating                                        32.4
+  ranking                                       1
+  secondOrderWins                               None
+  sos                                           None
+  offense.ranking                               2
+  offense.rating                                40.8
+  offense.success                               None
+  offense.explosiveness                         None
+  offense.rushing                               None
+  offense.passing                               None
+  offense.standardDowns                         None
+  offense.passingDowns                          None
+  offense.runRate                               None
+  offense.pace                                  None
+  defense.ranking                               2
+  defense.rating                                9.9
+  defense.success                               None
+  defense.explosiveness                         None
+  defense.rushing                               None
+  defense.passing                               None
+  defense.standardDowns                         None
+  defense.passingDowns                          None
+  defense.havoc.total                           None
+  defense.havoc.frontSeven                      None
+  defense.havoc.db                              None
+  specialTeams.rating                           1.5
+
+--- srs_ratings (2025) ---
+  year                                          2025
+  team                                          'Indiana'
+  conference                                    'Big Ten'
+  division                                      None
+  ranking                                       1
+  rating                                        27.3
+
+--- talent (2025) ---
+  year                                          2025
+  team                                          'Georgia'
+  talent                                        1002.98
+
+======================================================================
+3. QUICK CHECKS (season 2025)
+======================================================================
+games: 3831 total | by season type: {'regular': 3745, 'postseason': 86}
+  completed/with scores: 3831 | neutral site: 130
+  classification pairs (home, away), top 6:
+    ('iii', 'iii'): 1215
+    ('ii', 'ii'): 876
+    ('fbs', 'fbs'): 808
+    ('fcs', 'fcs'): 691
+    ('fbs', 'fcs'): 126
+    ('fcs', 'ii'): 43
+
+lines: 1597 games | with at least one spread: 1597
+  providers: {'ESPN Bet': 1542, 'Bovada': 934, 'DraftKings': 813}
+  line entries with an opening spread: 2495
+
+advanced_game_stats: 3316 team-game rows | 1658 games
+  rows per game: {2: 1658}  (2 = both teams present)
+  completed FBS-vs-FBS games missing advanced stats: 0 of 808
+
+rankings: 17 poll-weeks | polls seen: {'Coaches Poll': 17, 'FCS Coaches Poll': 15, 'AFCA Division III Coaches Poll': 13, 'AP Top 25': 17, 'AFCA Division II Coaches Poll': 14, 'Playoff Committee Rankings': 6}
+

@@ -1,0 +1,148 @@
+Building games...
+Building lines...
+Building team_games...
+Building team_seasons...
+
+Saved to data/processed/
+  games.parquet         11,314 rows x 36 cols
+  team_games.parquet    22,628 rows x 70 cols
+  team_seasons.parquet   1,704 rows x 27 cols
+
+==============================================================================
+CHECKS BY SEASON  (spread/adv columns: share of completed FBS-vs-FBS games)
+==============================================================================
+season  games  fbs-fbs  fbs-fcs  other   done  cfp  spread    adv  mkt~margin r
+  2014    868      760      108      0    868    3  100.0%  97.9%         0.650
+  2015    870      765      105      0    870    3  100.0%  99.1%         0.676
+  2016    873      760      113      0    873    3  100.0%  98.3%         0.643
+  2017    874      776       98      0    874    3  100.0%  99.5%         0.682
+  2018    884      772      112      0    884    3  100.0%  99.7%         0.654
+  2019    888      774      114      0    888    3  100.0%  99.9%         0.709
+  2020    568      534       34      0    568    3  100.0% 100.0%         0.639
+  2021    887      770      117      0    887    3  100.0% 100.0%         0.665
+  2022    896      776      120      0    896    3  100.0% 100.0%         0.645
+  2023    910      792      118      0    910    3  100.0% 100.0%         0.659
+  2024    920      798      121      0    919   11  100.0%  99.5%         0.643
+  2025    934      808      126      0    934   11  100.0% 100.0%         0.671
+  2026    942      777      127      0    904    4  100.0% 100.0%         0.651
+
+  'mkt~margin r' = correlation of market predicted margin with actual margin.
+  Expect roughly +0.6 to +0.8. A negative value would mean the spread sign is flipped.
+
+SPORTSBOOKS FOUND, BY SEASON (games with a spread from that book)
+book    Bovada  Caesars  Caesars (Pennsylvania)  Caesars Sportsbook (Colorado)  DraftKings  ESPN Bet  SugarHouse  William Hill (New Jersey)  consensus  numberfire  teamrankings
+season                                                                                                                                                                          
+2014         0        0                       0                              0           0         0           0                          0        810         736           748
+2015         0        0                       0                              0           0         0           0                          0        795         755           752
+2016         0        0                       0                              0           0         0           0                          0        842         749           754
+2017         0        0                       0                              0           0         0           0                          0        859         765           766
+2018         0      705                       0                              0           0         0           0                          0        800         758           753
+2019       318      759                       0                              0           0         0           0                          0        880         771           774
+2020       514      439                       2                              0           0         0          94                         80        567         534           521
+2021       878        0                      15                              1           0         0           0                        862        870         145           769
+2022       825        0                       0                             12           0         0           0                        869        880           0           766
+2023       830        0                       0                             26         754       295           0                        565         29           0            52
+2024       802        0                       0                              0         811       895           0                          0          0           0             0
+2025       930        0                       0                              0         805       877           0                          0          0           0             0
+2026       929        0                       0                              0         942         0           0                          0          0           0             0
+
+MARKET ACCURACY ON COMPLETED FBS-vs-FBS GAMES (all seasons)
+  games with a spread: 9,862
+  mean error (actual - market): -0.11 pts   (near 0 = unbiased)
+  std of error: 15.59 pts   (the noise level a model has to live with)
+  mean absolute error: 12.27 pts
+  moneyline win-prob Brier score: 0.1841 on 4,532 games  (the bar to beat)
+
+CFP GAMES FOUND (check against the real brackets)
+  2014: 3 games
+     2015-01-01  Florida State vs Oregon  20-59  | ROSE BOWL GAME PRES. BY NORTHWESTERN MUTUAL - SEMIFINAL
+     2015-01-02  Ohio State vs Alabama  42-35  | ALLSTATE SUGAR BOWL - SEMIFINAL
+     2015-01-13  Ohio State vs Oregon  42-20  | CFP NATIONAL CHAMPIONSHIP GAME PRES. BY AT&T
+  2015: 3 games
+     2015-12-31  Clemson vs Oklahoma  37-17  | nan
+     2016-01-01  Alabama vs Michigan State  38-0  | nan
+     2016-01-12  Clemson vs Alabama  40-45  | CFP NATIONAL CHAMPIONSHIP GAME PRES. BY AT&T
+  2016: 3 games
+     2016-12-31  Alabama vs Washington  24-7  | nan
+     2017-01-01  Clemson vs Ohio State  31-0  | nan
+     2017-01-10  Alabama vs Clemson  31-35  | CFP NATIONAL CHAMPIONSHIP GAME PRESENTED BY AT&T
+  2017: 3 games
+     2018-01-01  Oklahoma vs Georgia  48-54  | ROSE BOWL GAME PRESENTED BY NORTHWESTERN MUTUAL - CFP SEMIFINAL
+     2018-01-02  Clemson vs Alabama  6-24  | ALLSTATE SUGAR BOWL - CFP SEMIFINAL
+     2018-01-09  Georgia vs Alabama  23-26  | CFP NATIONAL CHAMPIONSHIP PRESENTED BY AT&T
+  2018: 3 games
+     2018-12-29  Clemson vs Notre Dame  30-3  | GOODYEAR COTTON BOWL CLASSIC - CFP SEMIFINAL
+     2018-12-30  Alabama vs Oklahoma  45-34  | CAPITAL ONE ORANGE BOWL - CFP SEMIFINAL
+     2019-01-08  Alabama vs Clemson  16-44  | CFP NATIONAL CHAMPIONSHIP PRESENTED BY AT&T
+  2019: 3 games
+     2019-12-28  LSU vs Oklahoma  63-28  | CHICK-FIL-A PEACH BOWL - CFP SEMIFINAL
+     2019-12-29  Ohio State vs Clemson  23-29  | PLAYSTATION FIESTA BOWL - CFP SEMIFINAL
+     2020-01-14  LSU vs Clemson  42-25  | CFP NATIONAL CHAMPIONSHIP PRES. BY AT&T
+  2020: 3 games
+     2021-01-01  Alabama vs Notre Dame  31-14  | Rose Bowl Game Presented by Capital One - CFP Semifinal
+     2021-01-02  Clemson vs Ohio State  28-49  | Allstate Sugar Bowl - CFP Semifinal
+     2021-01-12  Alabama vs Ohio State  52-24  | CFP National Championship pres. by AT&T
+  2021: 3 games
+     2021-12-31  Alabama vs Cincinnati  27-6  | CFP Semifinal at the Goodyear Cotton Bowl Classic
+     2022-01-01  Michigan vs Georgia  11-34  | CFP Semifinal at the Capital One Orange Bowl
+     2022-01-11  Alabama vs Georgia  18-33  | CFP National Championship pres. by AT&T
+  2022: 3 games
+     2022-12-31  Michigan vs TCU  45-51  | CFP Semifinal at the Vrbo Fiesta Bowl
+     2023-01-01  Georgia vs Ohio State  42-41  | CFP Semifinal at the Chick-fil-A Peach Bowl
+     2023-01-10  Georgia vs TCU  65-7  | CFP National Championship pres. by AT&T
+  2023: 3 games
+     2024-01-01  Michigan vs Alabama  27-20  | CFP Semifinal at the Rose Bowl Game Pres. by Prudential
+     2024-01-02  Washington vs Texas  37-31  | CFP Semifinal at the Allstate Sugar Bowl
+     2024-01-09  Michigan vs Washington  34-13  | CFP National Championship Pres. by AT&T
+  2024: 11 games
+     2024-12-21  Notre Dame vs Indiana  27-17  | College Football Playoff First Round Game Presented by Allstate
+     2024-12-21  Penn State vs SMU  38-10  | College Football Playoff First Round Game Presented by Allstate
+     2024-12-21  Texas vs Clemson  38-24  | College Football Playoff First Round Game Presented by Allstate
+     2024-12-22  Ohio State vs Tennessee  42-17  | College Football Playoff First Round Game Presented by Allstate
+     2025-01-01  Boise State vs Penn State  14-31  | College Football Playoff Quarterfinal at the Vrbo Fiesta Bowl
+     2025-01-01  Arizona State vs Texas  31-39  | College Football Playoff Quarterfinal at the Chick-fil-A Peach Bowl
+     2025-01-01  Oregon vs Ohio State  21-41  | College Football Playoff Quarterfinal at the Rose Bowl Presented by Prudential
+     2025-01-02  Georgia vs Notre Dame  10-23  | College Football Playoff Quarterfinal at the Allstate Sugar Bowl - Rescheduled from Jan 1
+     2025-01-10  Penn State vs Notre Dame  24-27  | College Football Playoff Semifinal at the Capital One Orange Bowl
+     2025-01-11  Texas vs Ohio State  14-28  | College Football Playoff Semifinal at the Goodyear Cotton Bowl Classic
+     2025-01-21  Notre Dame vs Ohio State  23-34  | College Football Playoff National Championship Presented by AT&T
+  2025: 11 games
+     2025-12-20  Oklahoma vs Alabama  24-34  | College Football Playoff First Round Game
+     2025-12-20  Texas A&M vs Miami  3-10  | College Football Playoff First Round Game
+     2025-12-20  Ole Miss vs Tulane  41-10  | College Football Playoff First Round Game
+     2025-12-21  Oregon vs James Madison  51-34  | College Football Playoff First Round Game
+     2026-01-01  Ohio State vs Miami  14-24  | College Football Playoff Quarterfinal at the Goodyear Cotton Bowl Classic
+     2026-01-01  Texas Tech vs Oregon  0-23  | College Football Playoff Quarterfinal at the Capital One Orange Bowl
+     2026-01-01  Indiana vs Alabama  38-3  | College Football Playoff Quarterfinal at the Rose Bowl Presented by Prudential
+     2026-01-02  Georgia vs Ole Miss  34-39  | College Football Playoff Quarterfinal at the Allstate Sugar Bowl
+     2026-01-09  Ole Miss vs Miami  27-31  | College Football Playoff Semifinal at the Vrbo Fiesta Bowl
+     2026-01-10  Indiana vs Oregon  56-22  | College Football Playoff Semifinal at the Chick-fil-A Peach Bowl
+     2026-01-20  Indiana vs Miami  27-21  | College Football Playoff National Championship Presented by AT&T
+  2026: 4 games
+     2026-12-19  BYU vs Indiana  not played  | College Football Playoff First Round Game
+     2026-12-19  Tennessee vs Iowa  not played  | College Football Playoff First Round Game
+     2026-12-19  Texas vs Boise State  not played  | College Football Playoff First Round Game
+     2026-12-20  Miami vs Texas Tech  not played  | College Football Playoff First Round Game
+
+INTEGRITY
+  duplicate game_ids in games: 0
+  team_games rows per game: {2: 11314}  (expect {2: n})
+  team_games rows with advanced stats: 22,438 of 22,628
+  upcoming (not completed) games: 39 {2024: 1, 2026: 38}
+
+  team_seasons: FBS teams with NO value, by season
+          talent  ret_ppa_pct  cmp_sp  cmp_fpi  cmp_srs
+  season                                               
+  2014       128            3       0        0        0
+  2015         0            1       0        0        0
+  2016         0            0       0        0        0
+  2017         0            2       2        0        0
+  2018         0            1       0        0        0
+  2019         0            0       0        0        0
+  2020         0            0       0        1       51
+  2021         0            2       0        0        0
+  2022         0            1       0        0        0
+  2023         0            2       0        0        0
+  2024         0            1       0        0        0
+  2025         2            2       0        0        0
+  2026         0            2       0        0        0

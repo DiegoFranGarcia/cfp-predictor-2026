@@ -1,0 +1,44 @@
+{
+  "season": 2026,
+  "format": "12-team",
+  "note": "Fill in from the official CFP bracket. Team names must match CFBD spelling (check data/raw/fbs_teams/2026.json). Seeds 1-4 get byes.",
+  "seeds": {
+    "1": "", "2": "", "3": "", "4": "",
+    "5": "", "6": "", "7": "", "8": "",
+    "9": "", "10": "", "11": "", "12": ""
+  },
+  "rounds": [
+    {
+      "name": "First Round",
+      "games": [
+        {"id": "R1-A", "home": "seed:5", "away": "seed:12", "site": "campus"},
+        {"id": "R1-B", "home": "seed:6", "away": "seed:11", "site": "campus"},
+        {"id": "R1-C", "home": "seed:7", "away": "seed:10", "site": "campus"},
+        {"id": "R1-D", "home": "seed:8", "away": "seed:9",  "site": "campus"}
+      ]
+    },
+    {
+      "name": "Quarterfinals",
+      "games": [
+        {"id": "QF-1", "teams": ["seed:1", "winner:R1-D"], "site": "neutral", "bowl": ""},
+        {"id": "QF-2", "teams": ["seed:2", "winner:R1-C"], "site": "neutral", "bowl": ""},
+        {"id": "QF-3", "teams": ["seed:3", "winner:R1-B"], "site": "neutral", "bowl": ""},
+        {"id": "QF-4", "teams": ["seed:4", "winner:R1-A"], "site": "neutral", "bowl": ""}
+      ]
+    },
+    {
+      "name": "Semifinals",
+      "games": [
+        {"id": "SF-1", "teams": ["winner:QF-1", "winner:QF-4"], "site": "neutral", "bowl": ""},
+        {"id": "SF-2", "teams": ["winner:QF-2", "winner:QF-3"], "site": "neutral", "bowl": ""}
+      ]
+    },
+    {
+      "name": "National Championship",
+      "games": [
+        {"id": "NC", "teams": ["winner:SF-1", "winner:SF-2"], "site": "neutral", "bowl": "Las Vegas"}
+      ]
+    }
+  ],
+  "results": {}
+}

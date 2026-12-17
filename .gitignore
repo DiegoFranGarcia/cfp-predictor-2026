@@ -1,0 +1,22 @@
+# Secrets
+.env
+
+# Raw and processed data stay on your machine (re-creatable with src/fetch.py).
+# Only the small derived JSON files in site/data/ get published.
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+*.json.tmp
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# OS / editors
+.DS_Store
+.vscode/
+.idea/
