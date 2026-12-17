@@ -1,11 +1,11 @@
 {
   "season": 2026,
   "format": "12-team",
-  "note": "Fill in from the official CFP bracket. Team names must match CFBD spelling (check data/raw/fbs_teams/2026.json). Seeds 1-4 get byes.",
+  "note": "Seeds from the official CFP bracket (Selection Day, Dec. 6, 2026). Team names use CFBD spelling. Seeds 1-4 get byes. Record winners in 'results' as each game is played, e.g. \"R1-A\": \"Texas\".",
   "seeds": {
-    "1": "", "2": "", "3": "", "4": "",
-    "5": "", "6": "", "7": "", "8": "",
-    "9": "", "10": "", "11": "", "12": ""
+    "1": "Georgia", "2": "Utah", "3": "Notre Dame", "4": "Wake Forest",
+    "5": "Texas", "6": "Tennessee", "7": "Miami", "8": "BYU",
+    "9": "Indiana", "10": "Texas Tech", "11": "Iowa", "12": "Boise State"
   },
   "rounds": [
     {
@@ -20,10 +20,10 @@
     {
       "name": "Quarterfinals",
       "games": [
-        {"id": "QF-1", "teams": ["seed:1", "winner:R1-D"], "site": "neutral", "bowl": ""},
-        {"id": "QF-2", "teams": ["seed:2", "winner:R1-C"], "site": "neutral", "bowl": ""},
-        {"id": "QF-3", "teams": ["seed:3", "winner:R1-B"], "site": "neutral", "bowl": ""},
-        {"id": "QF-4", "teams": ["seed:4", "winner:R1-A"], "site": "neutral", "bowl": ""}
+        {"id": "QF-1", "teams": ["seed:1", "winner:R1-D"], "site": "neutral", "bowl": "Peach Bowl"},
+        {"id": "QF-2", "teams": ["seed:2", "winner:R1-C"], "site": "neutral", "bowl": "Fiesta Bowl"},
+        {"id": "QF-3", "teams": ["seed:3", "winner:R1-B"], "site": "neutral", "bowl": "Cotton Bowl"},
+        {"id": "QF-4", "teams": ["seed:4", "winner:R1-A"], "site": "neutral", "bowl": "Rose Bowl"}
       ]
     },
     {

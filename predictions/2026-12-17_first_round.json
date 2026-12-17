@@ -1,0 +1,290 @@
+{
+  "season": 2026,
+  "stage": "First Round",
+  "created_utc": "2026-12-17T16:37:14+00:00",
+  "settings": {
+    "n_sims": 100000,
+    "sigma": 16.722336325420237,
+    "tau": 3.0,
+    "home_pts": 2.4405742005275033,
+    "ratings_cutoff": "2026-12-15 22:30:00+00:00",
+    "adjustments": []
+  },
+  "results_so_far": {},
+  "advancement": {
+    "Georgia": {
+      "seed": 1,
+      "Quarterfinals": 1.0,
+      "Semifinals": 0.78598,
+      "Final": 0.55144,
+      "Champion": 0.34232
+    },
+    "Notre Dame": {
+      "seed": 3,
+      "Quarterfinals": 1.0,
+      "Semifinals": 0.76133,
+      "Final": 0.51645,
+      "Champion": 0.28761
+    },
+    "Wake Forest": {
+      "seed": 4,
+      "Quarterfinals": 1.0,
+      "Semifinals": 0.61354,
+      "Final": 0.23781,
+      "Champion": 0.10881
+    },
+    "Miami": {
+      "seed": 7,
+      "Quarterfinals": 0.73746,
+      "Semifinals": 0.44025,
+      "Final": 0.19424,
+      "Champion": 0.08596
+    },
+    "Utah": {
+      "seed": 2,
+      "Quarterfinals": 1.0,
+      "Semifinals": 0.45123,
+      "Final": 0.15871,
+      "Champion": 0.05693
+    },
+    "Texas": {
+      "seed": 5,
+      "Quarterfinals": 0.79764,
+      "Semifinals": 0.34459,
+      "Final": 0.11461,
+      "Champion": 0.04601
+    },
+    "Indiana": {
+      "seed": 9,
+      "Quarterfinals": 0.52489,
+      "Semifinals": 0.12767,
+      "Final": 0.05782,
+      "Champion": 0.02135
+    },
+    "Tennessee": {
+      "seed": 6,
+      "Quarterfinals": 0.57927,
+      "Semifinals": 0.14211,
+      "Final": 0.06053,
+      "Champion": 0.01919
+    },
+    "Iowa": {
+      "seed": 11,
+      "Quarterfinals": 0.42073,
+      "Semifinals": 0.09656,
+      "Final": 0.03901,
+      "Champion": 0.01161
+    },
+    "BYU": {
+      "seed": 8,
+      "Quarterfinals": 0.47511,
+      "Semifinals": 0.08635,
+      "Final": 0.03249,
+      "Champion": 0.01028
+    },
+    "Texas Tech": {
+      "seed": 10,
+      "Quarterfinals": 0.26254,
+      "Semifinals": 0.10852,
+      "Final": 0.03106,
+      "Champion": 0.00872
+    },
+    "Boise State": {
+      "seed": 12,
+      "Quarterfinals": 0.20236,
+      "Semifinals": 0.04187,
+      "Final": 0.00583,
+      "Champion": 0.00121
+    }
+  },
+  "games": [
+    {
+      "round": "First Round",
+      "game": "R1-A",
+      "team_a": "Texas",
+      "team_b": "Boise State",
+      "model_margin_a": 13.926133329536707,
+      "model_win_a": 0.7975173810706703,
+      "market_margin_a": 18.75,
+      "market_win_a": 0.8997637978157943,
+      "result": null
+    },
+    {
+      "round": "First Round",
+      "game": "R1-B",
+      "team_a": "Tennessee",
+      "team_b": "Iowa",
+      "model_margin_a": 3.271150360656829,
+      "model_win_a": 0.5775444872936745,
+      "market_margin_a": 4.5,
+      "market_win_a": 0.6206733175712138,
+      "result": null
+    },
+    {
+      "round": "First Round",
+      "game": "R1-C",
+      "team_a": "Miami",
+      "team_b": "Texas Tech",
+      "model_margin_a": 10.695257033477903,
+      "model_win_a": 0.7387768673856967,
+      "market_margin_a": 8.0,
+      "market_win_a": 0.7075431833647402,
+      "result": null
+    },
+    {
+      "round": "First Round",
+      "game": "R1-D",
+      "team_a": "BYU",
+      "team_b": "Indiana",
+      "model_margin_a": -1.0409760013414666,
+      "model_win_a": 0.47518162114980905,
+      "market_margin_a": -1.25,
+      "market_win_a": 0.46599271510477425,
+      "result": null
+    }
+  ],
+  "most_likely_finals": [
+    {
+      "teams": [
+        "Georgia",
+        "Notre Dame"
+      ],
+      "chance": 0.28547
+    },
+    {
+      "teams": [
+        "Notre Dame",
+        "Wake Forest"
+      ],
+      "chance": 0.12164
+    },
+    {
+      "teams": [
+        "Georgia",
+        "Miami"
+      ],
+      "chance": 0.10705
+    },
+    {
+      "teams": [
+        "Georgia",
+        "Utah"
+      ],
+      "chance": 0.08701
+    },
+    {
+      "teams": [
+        "Notre Dame",
+        "Texas"
+      ],
+      "chance": 0.0596
+    },
+    {
+      "teams": [
+        "Miami",
+        "Wake Forest"
+      ],
+      "chance": 0.04699
+    },
+    {
+      "teams": [
+        "Utah",
+        "Wake Forest"
+      ],
+      "chance": 0.03752
+    },
+    {
+      "teams": [
+        "Georgia",
+        "Tennessee"
+      ],
+      "chance": 0.03359
+    }
+  ],
+  "scenarios": {
+    "main forecast": {
+      "Georgia": 0.34404,
+      "Notre Dame": 0.28292,
+      "Wake Forest": 0.11230000000000001,
+      "Miami": 0.08394,
+      "Utah": 0.0568,
+      "Texas": 0.04628,
+      "Indiana": 0.022399999999999996,
+      "Tennessee": 0.01908,
+      "Iowa": 0.01118,
+      "BYU": 0.010659999999999998,
+      "Texas Tech": 0.00902,
+      "Boise State": 0.00138
+    },
+    "bye rust \u22123 pts": {
+      "Georgia": 0.32726,
+      "Notre Dame": 0.26424,
+      "Wake Forest": 0.10662,
+      "Miami": 0.09832,
+      "Utah": 0.05218,
+      "Texas": 0.05738000000000001,
+      "Indiana": 0.02788,
+      "Tennessee": 0.024399999999999998,
+      "Iowa": 0.014839999999999999,
+      "BYU": 0.01394,
+      "Texas Tech": 0.0111,
+      "Boise State": 0.00184
+    },
+    "bye rust \u22126 pts": {
+      "Georgia": 0.30606,
+      "Notre Dame": 0.24603999999999998,
+      "Wake Forest": 0.09944000000000001,
+      "Miami": 0.11410000000000001,
+      "Utah": 0.0466,
+      "Texas": 0.0701,
+      "Indiana": 0.03554,
+      "Tennessee": 0.03026,
+      "Iowa": 0.01806,
+      "BYU": 0.01734,
+      "Texas Tech": 0.0138,
+      "Boise State": 0.00266
+    },
+    "home field 3.9 pts": {
+      "Georgia": 0.3441,
+      "Notre Dame": 0.28192,
+      "Wake Forest": 0.11116,
+      "Miami": 0.08694,
+      "Utah": 0.05634,
+      "Texas": 0.04746,
+      "Indiana": 0.02112,
+      "Tennessee": 0.01992,
+      "Iowa": 0.010280000000000001,
+      "BYU": 0.0114,
+      "Texas Tech": 0.00812,
+      "Boise State": 0.00124
+    },
+    "\u03c4 = 0": {
+      "Georgia": 0.35237999999999997,
+      "Notre Dame": 0.29082,
+      "Wake Forest": 0.11381999999999999,
+      "Miami": 0.08204,
+      "Utah": 0.05518,
+      "Texas": 0.04252000000000001,
+      "Indiana": 0.01936,
+      "Tennessee": 0.0175,
+      "Iowa": 0.00986,
+      "BYU": 0.00888,
+      "Texas Tech": 0.00672,
+      "Boise State": 0.00092
+    },
+    "\u03c4 = 5": {
+      "Georgia": 0.33202,
+      "Notre Dame": 0.27068,
+      "Wake Forest": 0.11042,
+      "Miami": 0.08895999999999998,
+      "Utah": 0.05878,
+      "Texas": 0.050320000000000004,
+      "Indiana": 0.02582,
+      "Tennessee": 0.02216,
+      "Iowa": 0.014460000000000002,
+      "BYU": 0.01372,
+      "Texas Tech": 0.01102,
+      "Boise State": 0.00164
+    }
+  }
+}
